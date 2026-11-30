@@ -1,0 +1,19 @@
+----------------------------------------------------------------------------------------------------------------------------------
+NCDrill File Report For: ASURT_High_Voltage_Indicator_PCB.PcbDoc   11/30/2026  3:26:27 AM
+----------------------------------------------------------------------------------------------------------------------------------
+
+Layer Pair : Top Layer to Bottom Layer
+ASCII Plated RoundHoles File : ASURT_High_Voltage_Indicator_PCB-Plated.TXT
+ASCII Non-Plated RoundHoles File : ASURT_High_Voltage_Indicator_PCB-NonPlated.TXT
+
+Tool       Hole Size               Hole Tolerance               Hole Type       Hole Count   Plated         Tool Travel
+----------------------------------------------------------------------------------------------------------------------------------
+T1      28mil (0.711mm)                                           Round             8         PTH        2.20inch (55.98mm)
+T2      39mil (1mm)                                               Round             6         PTH        0.98inch (24.83mm)
+T3      73mil (1.854mm)                                           Round             4         PTH        1.65inch (42.01mm)
+T4      78mil (1.98mm)                                            Round             4         PTH        1.01inch (25.57mm)
+T5      134mil (3.4mm)                                            Round             4         NPTH       8.18inch (207.83mm)
+----------------------------------------------------------------------------------------------------------------------------------
+Totals                                                                              26
+
+Total Processing Time (hh:mm:ss) : 00:00:00

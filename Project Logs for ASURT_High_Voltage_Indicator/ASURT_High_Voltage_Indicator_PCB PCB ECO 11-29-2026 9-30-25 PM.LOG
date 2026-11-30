@@ -1,0 +1,20 @@
+Added Component: Designator=J1(CONN_874270000-SD_02_MOL)
+Add component (AddParameter): Name = "Availability"; Value = "Unavailable"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MF"; Value = "{'manufacturer': u'Molex'}"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MP"; Value = "874270202"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "None"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Price"; Value = "None"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=J2(CONN_874270000-SD_02_MOL)
+Add component (AddParameter): Name = "Availability"; Value = "Unavailable"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MF"; Value = "{'manufacturer': u'Molex'}"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MP"; Value = "874270202"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "None"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Price"; Value = "None"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Pin To Net: NetName=DC_Link- Pin=J1-1
+Added Pin To Net: NetName=DC_Link- Pin=J1-2
+Added Pin To Net: NetName=DC_Link+ Pin=J2-1
+Added Pin To Net: NetName=DC_Link+ Pin=J2-2
+Added Member To Class: ClassName=ASURT_High_Voltage_Indicator_SCH Member=Component J1 874270202
+Added Member To Class: ClassName=ASURT_High_Voltage_Indicator_SCH Member=Component J2 874270202

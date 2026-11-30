@@ -1,0 +1,6 @@
+Added Component: Designator=H1212S-2WR3(G_S-2WR3 & H_S-2WR3)
+Added Pin To Net: NetName=+Vin Pin=H1212S-2WR3-1
+Added Pin To Net: NetName=DC_Link- Pin=H1212S-2WR3-2
+Added Pin To Net: NetName=HVI_GND Pin=H1212S-2WR3-5
+Added Pin To Net: NetName=NetC7_2 Pin=H1212S-2WR3-7
+Added Member To Class: ClassName=ASURT_High_Voltage_Indicator_SCH Member=Component H1212S-2WR3

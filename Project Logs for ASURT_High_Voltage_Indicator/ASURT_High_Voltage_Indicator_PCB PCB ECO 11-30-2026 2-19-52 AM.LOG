@@ -1,0 +1,11 @@
+Removed Pin From Net: NetName=+Vin Pin=J4-1
+Removed Pin From Net: NetName=DC_Link- Pin=J4-2
+Removed Pin From Net: NetName=HVI_GND Pin=J4-4
+Removed Pin From Net: NetName=NetC7_2 Pin=J4-6
+Removed Member From Class: ClassName=ASURT_High_Voltage_Indicator_SCH Member=J4
+Change Component Comment : Designator=R8 Old Comment=220 New Comment=680R
+Add Pin To Net: Unknown Pin: Pin H1212S-2WR3-1
+Add Pin To Net: Unknown Pin: Pin H1212S-2WR3-2
+Add Pin To Net: Unknown Pin: Pin H1212S-2WR3-5
+Add Pin To Net: Unknown Pin: Pin H1212S-2WR3-7
+Add Class Member: Failed to add class member : Component H1212S-2WR3

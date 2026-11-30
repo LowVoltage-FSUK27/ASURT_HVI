@@ -1,0 +1,21 @@
+Removed Pin From Net: NetName=DC_Link- Pin=C1-2
+Removed Pin From Net: NetName=DC_Link+ Pin=J1-1
+Removed Pin From Net: NetName=DC_Link+ Pin=J1-1
+Removed Pin From Net: NetName=DC_Link- Pin=J1-3
+Removed Pin From Net: NetName=DC_Link- Pin=J1-3
+Change Component Comment : Designator=*1 Old Comment=B1205S-2WR3 New Comment=B1212S-2WR3
+Change Component Designator: OldDesignator=*1 NewDesignator=J4
+Change Component Designator: OldDesignator=J2 NewDesignator=J3
+Add component: Footprint Not Found CONN_874270000-SD_02_MOL
+Add component: Footprint Not Found CONN_874270000-SD_02_MOL
+Added Pin To Net: NetName=Net*1_2 Pin=C1-2
+Add Pin To Net: Unknown Pin: Pin J1-1
+Add Pin To Net: Unknown Pin: Pin J1-2
+Add Pin To Net: Unknown Pin: Pin J2-1
+Add Pin To Net: Unknown Pin: Pin J2-2
+Change Net Name : Old Net Name=DC_Link- New Net Name=Vip_GND
+Change Net Name : Old Net Name=Net*1_1 New Net Name=+Vin
+Change Net Name : Old Net Name=Net*1_2 New Net Name=DC_Link-
+Change Net Name : Old Net Name=Net*1_6 New Net Name=NetC7_2
+Change Net Name : Old Net Name=NetC2_2 New Net Name=VDD_Diode
+Added Member To Class: ClassName=ASURT_High_Voltage_Indicator_SCH Member=Component J3 S2B-XH-A(LF)(SN)
